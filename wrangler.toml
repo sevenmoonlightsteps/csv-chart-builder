@@ -1,0 +1,5 @@
+# Cloudflare Pages static deploy config
+# Deploy via: wrangler pages deploy dist --project-name csv-chart-builder
+
+name = "csv-chart-builder"
+pages_build_output_dir = "dist"
