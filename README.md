@@ -76,3 +76,7 @@ npx wrangler pages deploy dist --project-name csv-chart-builder
 ```
 
 The `public/_redirects` file handles SPA routing on Cloudflare Pages.
+
+---
+
+Built by [Gabriel Geronimo](https://github.com/sevenmoonlightsteps) - senior full-stack & applied-AI developer. More tools and live demos at [aurealis.ca](https://aurealis.ca).
